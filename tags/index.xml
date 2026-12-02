@@ -11,13 +11,83 @@
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Sep 2026 23:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:20:00 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Go</title>
+      <link>https://kosnamm.github.io/tags/go/</link>
+      <pubDate>Wed, 02 Dec 2026 20:20:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/go/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Observability</title>
+      <link>https://kosnamm.github.io/tags/observability/</link>
+      <pubDate>Wed, 02 Dec 2026 20:20:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/observability/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Performance</title>
+      <link>https://kosnamm.github.io/tags/performance/</link>
+      <pubDate>Wed, 02 Dec 2026 20:20:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/performance/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Profiling</title>
+      <link>https://kosnamm.github.io/tags/profiling/</link>
+      <pubDate>Wed, 02 Dec 2026 20:20:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/profiling/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LLM</title>
+      <link>https://kosnamm.github.io/tags/llm/</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/llm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Python</title>
+      <link>https://kosnamm.github.io/tags/python/</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/python/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>RAG</title>
+      <link>https://kosnamm.github.io/tags/rag/</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/rag/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Retrieval</title>
+      <link>https://kosnamm.github.io/tags/retrieval/</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/retrieval/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Agent</title>
       <link>https://kosnamm.github.io/tags/agent/</link>
-      <pubDate>Thu, 03 Sep 2026 23:00:00 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/tags/agent/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Distributed Systems</title>
+      <link>https://kosnamm.github.io/tags/distributed-systems/</link>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/distributed-systems/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multi-Agent</title>
+      <link>https://kosnamm.github.io/tags/multi-agent/</link>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/tags/multi-agent/</guid>
       <description></description>
     </item>
     <item>

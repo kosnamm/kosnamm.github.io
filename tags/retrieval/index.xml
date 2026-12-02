@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Retrieval on Matthew&#39;s Blog</title>
+    <link>https://kosnamm.github.io/tags/retrieval/</link>
+    <description>Recent content in Retrieval on Matthew&#39;s Blog</description>
+    <image>
+      <title>Matthew&#39;s Blog</title>
+      <url>https://kosnamm.github.io/tn.png</url>
+      <link>https://kosnamm.github.io/tn.png</link>
+    </image>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 02 Dec 2026 20:10:00 +0800</lastBuildDate>
+    <atom:link href="https://kosnamm.github.io/tags/retrieval/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>RAG 进阶之路：从稠密检索到混合召回与 Cross-Encoder Rerank 优化</title>
+      <link>https://kosnamm.github.io/posts/rag-hybrid-rerank/</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/posts/rag-hybrid-rerank/</guid>
+      <description>搭建一个中文知识库检索实验，逐步加入 BM25、RRF、Cross-Encoder 和 Parent-Document 回填，再用召回率、上下文预算与分阶段时延判断优化是否有效。</description>
+    </item>
+  </channel>
+</rss>

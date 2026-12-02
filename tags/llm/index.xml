@@ -9,16 +9,16 @@
       <url>https://kosnamm.github.io/tn.png</url>
       <link>https://kosnamm.github.io/tn.png</link>
     </image>
-    <generator>Hugo -- 0.148.2</generator>
+    <generator>Hugo -- 0.152.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 23 Sep 2025 16:25:41 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:10:00 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/tags/llm/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Multi Agent Based Text2sql Middleware</title>
-      <link>https://kosnamm.github.io/multi-agent_based_text2sql_middleware/</link>
-      <pubDate>Tue, 23 Sep 2025 16:25:41 +0800</pubDate>
-      <guid>https://kosnamm.github.io/multi-agent_based_text2sql_middleware/</guid>
-      <description></description>
+      <title>RAG 进阶之路：从稠密检索到混合召回与 Cross-Encoder Rerank 优化</title>
+      <link>https://kosnamm.github.io/posts/rag-hybrid-rerank/</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/posts/rag-hybrid-rerank/</guid>
+      <description>搭建一个中文知识库检索实验，逐步加入 BM25、RRF、Cross-Encoder 和 Parent-Document 回填，再用召回率、上下文预算与分阶段时延判断优化是否有效。</description>
     </item>
   </channel>
 </rss>

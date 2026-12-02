@@ -1,0 +1,36 @@
+pyroscope.scrape "go_demo" {
+  targets = [{
+    "__address__" = "127.0.0.1:6060",
+    "service_name" = "profiler-demo",
+    "environment" = "local",
+    "version" = "demo-v1",
+  }]
+  forward_to = [pyroscope.write.local.receiver]
+  scrape_interval = "30s"
+  scrape_timeout = "20s"
+  delta_profiling_duration = "15s"
+  profiling_config {
+    profile.process_cpu {
+      enabled = true
+      delta = true
+    }
+    profile.memory {
+      enabled = true
+    }
+    profile.goroutine {
+      enabled = false
+    }
+    profile.block {
+      enabled = false
+    }
+    profile.mutex {
+      enabled = false
+    }
+  }
+}
+
+pyroscope.write "local" {
+  endpoint {
+    url = "http://127.0.0.1:4040"
+  }
+}

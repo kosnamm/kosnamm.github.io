@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Go on Matthew&#39;s Blog</title>
+    <link>https://kosnamm.github.io/tags/go/</link>
+    <description>Recent content in Go on Matthew&#39;s Blog</description>
+    <image>
+      <title>Matthew&#39;s Blog</title>
+      <url>https://kosnamm.github.io/tn.png</url>
+      <link>https://kosnamm.github.io/tn.png</link>
+    </image>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 02 Dec 2026 20:20:00 +0800</lastBuildDate>
+    <atom:link href="https://kosnamm.github.io/tags/go/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>基于 Continuous Profiling 的性能定位实战</title>
+      <link>https://kosnamm.github.io/posts/continuous-profiling/</link>
+      <pubDate>Wed, 02 Dec 2026 20:20:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/posts/continuous-profiling/</guid>
+      <description>用一个可运行的 Go 服务复现无界缓存和重复计算，串起指标、CPU 采样、heap 差分、修复与回归验证，并说明如何将临时 pprof 排查接入持续剖析。</description>
+    </item>
+  </channel>
+</rss>

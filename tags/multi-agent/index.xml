@@ -9,16 +9,16 @@
       <url>https://kosnamm.github.io/tn.png</url>
       <link>https://kosnamm.github.io/tn.png</link>
     </image>
-    <generator>Hugo -- 0.148.2</generator>
+    <generator>Hugo -- 0.152.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 23 Sep 2025 16:25:41 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/tags/multi-agent/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Multi Agent Based Text2sql Middleware</title>
-      <link>https://kosnamm.github.io/multi-agent_based_text2sql_middleware/</link>
-      <pubDate>Tue, 23 Sep 2025 16:25:41 +0800</pubDate>
-      <guid>https://kosnamm.github.io/multi-agent_based_text2sql_middleware/</guid>
-      <description></description>
+      <title>生产级 Multi-Agent 系统的状态持久化与状态机设计</title>
+      <link>https://kosnamm.github.io/posts/production-multi-agent-state/</link>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
+      <guid>https://kosnamm.github.io/posts/production-multi-agent-state/</guid>
+      <description>从一次工具成功、Worker 崩溃的故障出发，用状态机、租约、版本栅栏和幂等键构建可恢复的 Agent 执行流程。附 Python 故障注入实验与 PostgreSQL 领取任务示例。</description>
     </item>
   </channel>
 </rss>
