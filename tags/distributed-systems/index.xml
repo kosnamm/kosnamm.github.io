@@ -11,12 +11,12 @@
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:14:20 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/tags/distributed-systems/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>生产级 Multi-Agent 系统的状态持久化与状态机设计</title>
       <link>https://kosnamm.github.io/posts/production-multi-agent-state/</link>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
+      <pubDate>Fri, 16 Oct 2026 22:18:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/posts/production-multi-agent-state/</guid>
       <description>从一次工具成功、Worker 崩溃的故障出发，用状态机、租约、版本栅栏和幂等键构建可恢复的 Agent 执行流程。附 Python 故障注入实验与 PostgreSQL 领取任务示例。</description>
     </item>
