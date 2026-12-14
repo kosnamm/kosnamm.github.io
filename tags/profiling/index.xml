@@ -9,16 +9,16 @@
       <url>https://kosnamm.github.io/tn.png</url>
       <link>https://kosnamm.github.io/tn.png</link>
     </image>
-    <generator>Hugo -- 0.152.2</generator>
+    <generator>Hugo -- 0.148.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:14:20 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:50:00 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/tags/profiling/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>基于 Continuous Profiling 的性能定位实战</title>
+      <title>用 Go pprof 算一笔内存账</title>
       <link>https://kosnamm.github.io/posts/continuous-profiling/</link>
       <pubDate>Wed, 02 Dec 2026 21:36:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/posts/continuous-profiling/</guid>
-      <description>用一个可运行的 Go 服务复现无界缓存和重复计算，串起指标、CPU 采样、heap 差分、修复与回归验证，并说明如何将临时 pprof 排查接入持续剖析。</description>
+      <description>缓存已经限制到 32 条，怎么算都只有 2 MiB。跑完 1500 次请求，pprof 里怎么还有 93.75 MiB？</description>
     </item>
   </channel>
 </rss>

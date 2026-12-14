@@ -9,16 +9,16 @@
       <url>https://kosnamm.github.io/tn.png</url>
       <link>https://kosnamm.github.io/tn.png</link>
     </image>
-    <generator>Hugo -- 0.152.2</generator>
+    <generator>Hugo -- 0.148.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:14:20 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:50:00 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/tags/distributed-systems/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>生产级 Multi-Agent 系统的状态持久化与状态机设计</title>
+      <title>Multi-Agent 任务只成功了一次，报告怎么发了两遍？</title>
       <link>https://kosnamm.github.io/posts/production-multi-agent-state/</link>
       <pubDate>Fri, 16 Oct 2026 22:18:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/posts/production-multi-agent-state/</guid>
-      <description>从一次工具成功、Worker 崩溃的故障出发，用状态机、租约、版本栅栏和幂等键构建可恢复的 Agent 执行流程。附 Python 故障注入实验与 PostgreSQL 领取任务示例。</description>
+      <description>两次实验，任务日志一模一样，接收端却多了一条发布记录。顺着一次 Worker 接管，看看租约、版本号和幂等键各自管到哪儿。</description>
     </item>
   </channel>
 </rss>
