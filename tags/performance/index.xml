@@ -14,7 +14,7 @@
     <lastBuildDate>Mon, 14 Dec 2026 10:50:00 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/tags/performance/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>用 Go pprof 算一笔内存账</title>
+      <title>基于 Continuous Profiling 的性能定位实战</title>
       <link>https://kosnamm.github.io/posts/continuous-profiling/</link>
       <pubDate>Wed, 02 Dec 2026 21:36:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/posts/continuous-profiling/</guid>

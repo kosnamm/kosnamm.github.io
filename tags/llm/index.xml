@@ -14,7 +14,7 @@
     <lastBuildDate>Mon, 14 Dec 2026 10:50:00 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/tags/llm/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>我给 RAG 写了个太容易通过的测试</title>
+      <title>RAG 进阶之路：从稠密检索到混合召回与 Cross-Encoder Rerank 优化</title>
       <link>https://kosnamm.github.io/posts/rag-hybrid-rerank/</link>
       <pubDate>Sun, 08 Nov 2026 16:42:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/posts/rag-hybrid-rerank/</guid>

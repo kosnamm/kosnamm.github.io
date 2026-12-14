@@ -14,21 +14,21 @@
     <lastBuildDate>Mon, 14 Dec 2026 10:50:00 +0800</lastBuildDate>
     <atom:link href="https://kosnamm.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>用 Go pprof 算一笔内存账</title>
+      <title>基于 Continuous Profiling 的性能定位实战</title>
       <link>https://kosnamm.github.io/posts/continuous-profiling/</link>
       <pubDate>Wed, 02 Dec 2026 21:36:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/posts/continuous-profiling/</guid>
       <description>缓存已经限制到 32 条，怎么算都只有 2 MiB。跑完 1500 次请求，pprof 里怎么还有 93.75 MiB？</description>
     </item>
     <item>
-      <title>我给 RAG 写了个太容易通过的测试</title>
+      <title>RAG 进阶之路：从稠密检索到混合召回与 Cross-Encoder Rerank 优化</title>
       <link>https://kosnamm.github.io/posts/rag-hybrid-rerank/</link>
       <pubDate>Sun, 08 Nov 2026 16:42:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/posts/rag-hybrid-rerank/</guid>
       <description>只搜 E1042，限流手册排第一。加上「如何处理」四个字，正确片段掉到了第三名。前两名倒是挺整齐，都来自同一句话。</description>
     </item>
     <item>
-      <title>Multi-Agent 任务只成功了一次，报告怎么发了两遍？</title>
+      <title>生产级 Multi-Agent 系统的状态持久化与状态机设计</title>
       <link>https://kosnamm.github.io/posts/production-multi-agent-state/</link>
       <pubDate>Fri, 16 Oct 2026 22:18:00 +0800</pubDate>
       <guid>https://kosnamm.github.io/posts/production-multi-agent-state/</guid>
